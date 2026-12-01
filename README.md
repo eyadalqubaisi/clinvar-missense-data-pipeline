@@ -44,7 +44,7 @@ Output columns: variant_id, GeneSymbol, aa_ref, aa_pos, aa_alt, substitution, Cl
 ## What the data shows
 
 - **Class imbalance.** Benign outnumbers pathogenic roughly two to one, so accuracy is a misleading metric here — PR-AUC is the appropriate choice.
-- **Gene concentration.** FBN1, TTN, KMT2D, BRCA1 and BRCA2 dominate the counts. This reflects clinical testing volume, not biology, and it means a random train/test split would let the model memorise genes instead of learning. A gene-level group split is required.
+- **Gene concentration.** FBN1, TTN, KMT2D, SCN1A and DNAH11 dominate the counts. This reflects clinical testing volume, not biology, and it means a random train/test split would let the model memorise genes instead of learning. A gene-level group split is required.
 - **Substitution patterns.** Arg to Gln, Ala to Thr and Arg to His are the most frequent substitutions, reflecting the structure of the genetic code itself.
 
 ## Running it
